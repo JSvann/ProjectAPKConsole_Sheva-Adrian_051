@@ -1,0 +1,14 @@
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\bin\Debug\net9.0\ProjectAPKConsole.exe
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\bin\Debug\net9.0\ProjectAPKConsole.deps.json
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\bin\Debug\net9.0\ProjectAPKConsole.runtimeconfig.json
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\bin\Debug\net9.0\ProjectAPKConsole.dll
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\bin\Debug\net9.0\ProjectAPKConsole.pdb
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.AssemblyInfo.cs
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.dll
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\refint\ProjectAPKConsole.dll
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.pdb
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.genruntimeconfig.cache
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ref\ProjectAPKConsole.dll
