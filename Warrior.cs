@@ -1,6 +1,4 @@
-﻿// Warrior.cs
-
-/// <summary>
+﻿/// <summary>
 /// Derived class yang mewarisi dari Character.
 /// Menunjukkan Inheritance dan Overriding.
 /// </summary>
@@ -16,12 +14,17 @@ public class Warrior : Character
     }
 
     // --- 5.1. Polymorphism (Overriding) ---
-    // Meng-override method dari base class.
-    public override void UseSpecialAbility()
+    // Meng-override method dari base class, sesuaikan dengan parameter baru
+    public override void UseSpecialAbility(Character target)
     {
         if (Rage >= 10)
         {
-            Console.WriteLine($"{Name} menggunakan 'Power Strike' dengan amarahnya!");
+            int specialDamage = EquippedWeapon.Damage + (Level * 2); // Damage = Damage Senjata + bonus dari Level
+            Console.WriteLine($"⚔️ {Name} menggunakan 'Power Strike' pada {target.Name} dan memberikan {specialDamage} damage!");
+            
+            // Terapkan damage ke target
+            target.TakeDamage(specialDamage);
+
             Rage -= 10;
         }
         else

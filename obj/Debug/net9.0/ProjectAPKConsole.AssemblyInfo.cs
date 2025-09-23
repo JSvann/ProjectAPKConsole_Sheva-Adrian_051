@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjectAPKConsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af4b520e9acb536b7e028629651d826c897101f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjectAPKConsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjectAPKConsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

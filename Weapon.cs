@@ -1,6 +1,4 @@
-﻿// Weapon.cs
-
-/// <summary>
+﻿/// <summary>
 /// Class ini merepresentasikan senjata.
 /// Digunakan untuk menunjukkan konsep Composition.
 /// </summary>

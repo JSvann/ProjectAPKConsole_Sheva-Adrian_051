@@ -12,3 +12,4 @@ C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConso
 C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.pdb
 C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.genruntimeconfig.cache
 C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ref\ProjectAPKConsole.dll
+C:\Users\USER\OneDrive - Politeknik Astra\Documents\PRG Platform\ProjectAPKConsole\obj\Debug\net9.0\ProjectAPKConsole.sourcelink.json

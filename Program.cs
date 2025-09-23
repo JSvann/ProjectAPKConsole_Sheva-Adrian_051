@@ -1,4 +1,3 @@
-// Program.cs
 using System;
 
 class Program
@@ -22,8 +21,8 @@ class Program
             Console.WriteLine("\n=== Pilih Aksi Anda ===");
             Console.WriteLine("1. Tampilkan Status Arthur");
             Console.WriteLine("2. Tampilkan Status Merlin");
-            Console.WriteLine("3. Arthur Gunakan Kemampuan Spesial");
-            Console.WriteLine("4. Merlin Gunakan Kemampuan Spesial");
+            Console.WriteLine("3. Arthur Gunakan Kemampuan Spesial (Target: Merlin)");
+            Console.WriteLine("4. Merlin Gunakan Kemampuan Spesial (Target: Arthur)");
             Console.WriteLine("5. Arthur Serang Merlin!");
             Console.WriteLine("q. Keluar dari Program");
             Console.Write("Pilihan Anda: ");
@@ -46,11 +45,11 @@ class Program
                     break;
 
                 case "3":
-                    arthur.UseSpecialAbility();
+                    arthur.UseSpecialAbility(merlin);
                     break;
 
                 case "4":
-                    merlin.UseSpecialAbility();
+                    merlin.UseSpecialAbility(arthur);
                     break;
                 
                 case "5":

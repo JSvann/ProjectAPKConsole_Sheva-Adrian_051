@@ -1,6 +1,4 @@
-﻿// Character.cs
-
-/// <summary>
+﻿/// <summary>
 /// Ini adalah Base Class untuk semua karakter game.
 /// Menunjukkan: Encapsulation, Overloading, dan persiapan Overriding.
 /// </summary>
@@ -50,9 +48,9 @@ public class Character
     
     // --- 5.1. Polymorphism (Overriding) ---
     // Dibuat 'virtual' agar bisa di-override oleh class turunan.
-    public virtual void UseSpecialAbility()
+    public virtual void UseSpecialAbility(Character target)
     {
-        Console.WriteLine($"{Name} tidak punya kemampuan spesial.");
+        Console.WriteLine($"{Name} tidak punya kemampuan spesial untuk digunakan pada {target.Name}.");
     }
     
     public void DisplayStatus()

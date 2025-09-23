@@ -1,6 +1,4 @@
-﻿// Mage.cs
-
-/// <summary>
+﻿/// <summary>
 /// Derived class lain yang mewarisi dari Character.
 /// Menunjukkan Inheritance dan Overriding.
 /// </summary>
@@ -17,11 +15,16 @@ public class Mage : Character
 
     // --- 5.1. Polymorphism (Overriding) ---
     // Meng-override method dengan implementasi yang benar-benar berbeda.
-    public override void UseSpecialAbility()
+    public override void UseSpecialAbility(Character target)
     {
         if (Mana >= 20)
         {
-            Console.WriteLine($"{Name} merapal mantra 'Fireball'!");
+            int magicDamage = Level * 5; // Damage sihir murni dari Level
+            Console.WriteLine($"✨ {Name} merapal mantra 'Fireball' ke {target.Name}, memberikan {magicDamage} damage api!");
+
+            // Terapkan damage ke target dengan tipe damage "Api"
+            target.TakeDamage(magicDamage, "Api");
+            
             Mana -= 20;
         }
         else
